@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Object and Array</title>
+    </head>
+    <body>
+        <h1>Object and Array</h1>
+        <div id="divtag"></div>
+    </body>
+    <script>
+        console.log("js is running");
+        let animal = {
+                        name: "Dog",
+                        ype: "Mammal",
+                        sound: "Bark"
+                        };
+
+        let car = {
+                    brand: "Tesla",
+                    model: "Model S",
+                    year: 2025
+                    };
+
+        console.log(animal);
+        console.log(car);
+        let str = "hello";
+        let reversed = str.split("").reverse();
+        console.log("Reversed:", reversed);
+        let numbers = [45, 12, 78, 3, 99, 23];
+        var max=numbers[0];
+        var min=numbers[0];
+        numbers.forEach(
+            (ele,index)=>{
+                if(numbers[index]>max){
+                    max=numbers[index];
+                }
+                else if(numbers[index]<min){
+                    min=numbers[index];
+                }
+            }
+        )
+        console.log(max);
+        console.log(min);
+        let element=document.getElementById("divtag");
+        element.innerHTML=numbers.slice(0,3);
+        document.body.appendChild(element);
+        let letters = ["A", "B", "C", "D", "E", "F"];
+        letters.splice(3, 1, "X", "Y");
+        console.log("Modified letters array:", letters);
+
+    </script>
+</html>
